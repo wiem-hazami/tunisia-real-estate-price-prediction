@@ -1,0 +1,11 @@
+# environnement virtuel
+.venv/
+
+# fichiers temporaires Python
+__pycache__/
+
+# données brutes scrapées 
+data/raw/
+
+# Secrets (clés API)
+.env
