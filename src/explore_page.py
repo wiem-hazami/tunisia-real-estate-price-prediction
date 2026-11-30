@@ -2,7 +2,7 @@ import json
 import requests
 from bs4 import BeautifulSoup
 
-url = "https://www.tayara.tn/listing/c/immobilier/?page=1"
+url = "https://www.tayara.tn/listing/c/immobilier/appartements/?page=1"
 headers = {"User-Agent": "Mozilla/5.0"}
 response = requests.get(url, headers=headers, timeout=10)
 soup = BeautifulSoup(response.text, "html.parser")
